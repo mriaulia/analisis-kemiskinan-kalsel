@@ -4,7 +4,7 @@ Proyek poster analisis statistik data publik — Statistika dan Probabilitas (TI
 
 **Kelompok:** *(isi nama kelompok / nama anggota)*
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/NAMA-REPO/blob/main/Analisis_Statistik_Kalsel_BagianABC_revisi.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mriaulia/analisis-kemiskinan-kalsel/blob/main/Analisis_Statistik_Kalsel_BagianABC_revisi.ipynb)
 
 ## Pertanyaan penelitian
 Bagaimana kemiskinan di 13 kabupaten/kota Kalimantan Selatan berubah, di mana kantongnya, dan apakah IPM yang naik berarti kemiskinan turun?
@@ -20,7 +20,6 @@ Bagaimana kemiskinan di 13 kabupaten/kota Kalimantan Selatan berubah, di mana ka
 | `Analisis_Statistik_Kalsel_BagianABC_revisi.ipynb` | Notebook: Bagian A (deskriptif), B (inferensial), C (tiga insight) |
 | `panel_kalsel_kabkota_2010_2026.csv` | Dataset panel |
 | `kamus_data_panel_kalsel.md` | Kamus data dan catatan kualitas data |
-| `poster/` | Gambar insight dan draf teks poster |
 
 ## Cara menjalankan
 1. Klik tombol **Open in Colab** di atas.
